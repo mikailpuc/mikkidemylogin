@@ -1,0 +1,127 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html, body{
+    display:grid;
+    height:100%;
+    place-items: center;
+    background: #f2f2f2;
+
+}
+.container{
+    place-items: center;
+    width: 380px;
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 15px 20px rgb(0,0,0,0.1);
+}
+
+.container .title{
+    color: #fff;
+    width: 100%;
+    font-size: 35px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 100px;
+    border-radius: 15px 15px 0 0;
+    background: linear-gradient(-135deg, #c850c0,#4158d0);
+    
+    
+
+}
+
+.container form{
+    width: 100%;
+    padding: 10px 30px 50px 30px ;
+}
+
+.container form .fill{
+    height: 50px;
+    width: 100%;
+    margin-top: 20px;
+    position: relative;
+  
+}
+
+.container form .fill input{
+    height: 100%;
+    width: 100%;
+    outline: none;
+    padding-left: 20px;
+    border-radius: 25px;
+    outline: none;
+    border: 1px solid lightslategray;
+    transition: all 0.3s ease;
+
+}
+
+.container form .fill label{
+    color: #999;
+    position: absolute;
+    top: 50%;
+    left:20px;
+    font-size: 17px;
+    transform: translateY(-50%);
+    
+    pointer-events: none;
+
+}
+.container form .fill input:focus{
+    border-color: #4158d0;
+}
+
+.container form .fill input:focus ~label{
+    font-size: 15px;
+    top:0;
+    background-color: #fff;
+    transform: translateY(-50%);
+    transition: all 0.3s ease;
+
+}
+.container form .fill input:focus ~label,
+.container form .fill input:valid ~label{
+    top: 0%;
+    background-color: #fff;
+
+}
+.container form .reset a{
+    text-decoration: none;
+    color: #4158d0;
+    margin: 5px 0 0 10px;
+}
+.container form .reset a:hover{
+   text-decoration: underline;
+}
+.container form input[type="submit"]{
+    color: #fff;
+    background: linear-gradient(-135deg, #c850c0,#4158d0);
+    cursor: pointer;
+    font-size: 18px;
+    border: none;
+}
+.container form input[type="submit"]:active{
+    transform: scale(1.05);
+}
+.container form .signup{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container form .signup a{
+    text-decoration: none;
+    color: #4158d0;
+}
+.container form .signup a:hover{
+    text-decoration:  underline;
+   
+}
+.social-icon{
+    display: flex;
+    margin-top: 20px;
+    justify-content: center;
+}
